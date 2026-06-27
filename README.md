@@ -143,7 +143,7 @@ AI-Xray-Analyzer/
 
 > Upload an X-ray → Get a full structured radiology report in ~30 seconds
 
-_(Add demo screenshot or screen recording here)_
+![Demo Screenshot](demo.png)
 
 ---
 
