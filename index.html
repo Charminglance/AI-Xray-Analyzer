@@ -5,12 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>X-Ray Analyzer</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 </head>
 <body>
+
+    <div class="grid-wrapper">
+        <div class="grid-background"></div>
+    </div>
     <div class="container">
         <header>
             <h1>X-Ray Analyzer</h1>
-            <p>Upload an X-ray image to get an AI-powered analysis</p>
+            <p>AI-powered radiology analysis — powered by MedGemma 4B</p>
+            <button class="new-btn hidden" id="newBtn">+ New Analysis</button>
         </header>
 
         <main>
@@ -19,7 +25,7 @@
                 <div class="upload-content" id="uploadContent">
                     <div class="upload-icon">⬆</div>
                     <p>Drop your X-ray here or <span class="highlight">click to upload</span></p>
-                    <p class="sub">Supports JPG, PNG, DICOM previews</p>
+                    <p class="sub">Supports JPG, PNG, WEBP</p>
                 </div>
                 <img id="preview" class="preview hidden" alt="X-ray preview">
             </div>
@@ -28,12 +34,24 @@
 
             <div class="results hidden" id="results">
                 <div class="results-header">
-                    <span class="pulse"></span>
-                    <h2>Analysis Results</h2>
+                    <div class="results-header-left">
+                        <span class="pulse"></span>
+                        <h2>Analysis Results</h2>
+                    </div>
+                    <button class="pdf-btn" id="pdfBtn">Download PDF</button>
                 </div>
-                <div class="results-body" id="resultsBody"></div>
+                <div id="resultsBody"></div>
+            </div>
+
+            <div class="history-section" id="historySection" style="display:none">
+                <div class="history-title">Past Analyses</div>
+                <div class="history-list" id="historyList"></div>
             </div>
         </main>
+
+        <div class="disclaimer">
+            For educational and research purposes only. Not a substitute for professional medical advice.
+        </div>
     </div>
     <script src="script.js"></script>
 </body>
