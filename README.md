@@ -127,23 +127,17 @@ Visit [http://localhost:3000](http://localhost:3000)
 
 ## 📁 Project Structure
 
+```
 AI-Xray-Analyzer/
-
-├── index.html # Frontend UI
-
-├── style.css # Styling
-
-├── script.js # Frontend logic (upload, results, history, PDF)
-
-├── server.js # Node.js backend (receives image, calls Python server)
-
-├── medgemma_server.py # Python Flask server (runs MedGemma on GPU)
-
-├── .env # HuggingFace token (not committed)
-
+├── index.html          # Frontend UI
+├── style.css           # Styling
+├── script.js           # Frontend logic (upload, results, history, PDF)
+├── server.js           # Node.js backend (receives image, calls Python server)
+├── medgemma_server.py  # Python Flask server (runs MedGemma on GPU)
+├── .env                # HuggingFace token (not committed)
 ├── .gitignore
-
-## └── package.json
+└── package.json
+```
 
 ## 📸 Demo
 
