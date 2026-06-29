@@ -1,4 +1,4 @@
-# 🩻 AI X-Ray Analyzer
+# 🩻 MedScan-AI- AI X-Ray Analyzer
 
 > An AI-powered radiology assistant that analyzes X-ray images locally using Google's MedGemma 4B model — no cloud, no data leaves your machine.
 
